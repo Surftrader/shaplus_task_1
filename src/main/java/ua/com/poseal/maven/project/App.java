@@ -14,8 +14,8 @@ import org.slf4j.LoggerFactory;
 public class App {
     private static final Logger LOGGER = LoggerFactory.getLogger(App.class);
     private final static String PROPERTY_FILE = "application.properties";
-    private final static String OUTPUT_TYPE_KEY = "type";
-    private final static String TYPE_XML = "xml";
+    private final static String OUTPUT_FORMAT_KEY = "format";
+    private final static String FORMAT_XML = "xml";
     private final static String USER_NAME = "username";
     private final static String START_TEXT_MESSAGE = "Привіт, ";
     private final static String END_TEXT_MESSAGE = "!";
@@ -72,19 +72,19 @@ public class App {
     }
 
     /**
-     * This method creates instance of View.class. It depends on system property (type).
-     * If type=xml XMLView.class will be initialized otherwise JsonView.class.
+     * This method creates instance of View.class. It depends on system property (format).
+     * If format=xml XMLView.class will be initialized otherwise JsonView.class.
      *
      * @return (View) instance of View
      */
     private static View createView() {
         LOGGER.trace("Entered initView() method");
 
-        String type = System.getProperty(OUTPUT_TYPE_KEY);
-        LOGGER.info("Get type: \"{}\" from system properties", type);
+        String format = System.getProperty(OUTPUT_FORMAT_KEY);
+        LOGGER.info("Get format: \"{}\" from system properties", format);
 
         View view;
-        if (type != null && type.equalsIgnoreCase(TYPE_XML)) {
+        if (format != null && format.equalsIgnoreCase(FORMAT_XML)) {
             view = new XMLView();
             LOGGER.debug("View was initialized as {}", XMLView.class.getName());
         } else {
