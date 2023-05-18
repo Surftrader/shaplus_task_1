@@ -1,9 +1,6 @@
 package ua.com.poseal.maven.project;
 
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.io.Reader;
+import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.util.Objects;
 import java.util.Properties;
@@ -14,13 +11,14 @@ import org.slf4j.LoggerFactory;
 public class App {
     private static final Logger LOGGER = LoggerFactory.getLogger(App.class);
     private final static String PROPERTY_FILE = "application.properties";
+    private final static String PROPERTY_FOLDER = "config";
     private final static String OUTPUT_FORMAT_KEY = "format";
     private final static String FORMAT_XML = "xml";
     private final static String USER_NAME = "username";
     private final static String START_TEXT_MESSAGE = "Привіт, ";
     private final static String END_TEXT_MESSAGE = "!";
 
-    public static void main(String[] args) throws IOException {
+    public static void main(String[] args) {
         Properties properties = downloadProperties();
         Message message = createMessage(properties);
         View view = createView();
@@ -45,7 +43,7 @@ public class App {
     }
 
     /**
-     * This method downloads properties from file (PROPERTY_FILE)
+     * This method downloads properties from file
      *
      * @return (Properties) downloaded properties
      */
@@ -54,21 +52,54 @@ public class App {
 
         Properties properties = new Properties();
         LOGGER.trace("Instance of {} was created", Properties.class.getName());
-
-        try (InputStream is = App.class.getClassLoader().getResourceAsStream(PROPERTY_FILE)) {
-            LOGGER.trace("Instance of {} was created", InputStream.class.getName());
-
-            Reader reader = new InputStreamReader((Objects.requireNonNull(is)), StandardCharsets.UTF_8);
-            LOGGER.trace("Instance of {} was created", Reader.class.getName());
-
-            properties.load(reader);
-            LOGGER.debug("Properties were loaded");
-        } catch (IOException e) {
-            LOGGER.error("Error getting data from file");
+        File file = new File(PROPERTY_FOLDER + "/" + PROPERTY_FILE);
+        if (file.exists()) {
+            downloadExternalProperties(properties, file);
+        } else {
+            downloadInternalProperties(properties);
         }
 
         LOGGER.trace("Exited downloadProperties() method");
         return properties;
+    }
+
+    /**
+     * This method downloads properties from a resource (internal) file (PROPERTY_FILE)
+     *
+     * @param properties (Properties) downloaded properties
+     */
+    private static void downloadInternalProperties(Properties properties) {
+        try (InputStream is = App.class.getClassLoader().getResourceAsStream(PROPERTY_FILE)) {
+            LOGGER.trace("Instance of {} was created", InputStream.class.getName());
+
+            Reader reader = new InputStreamReader(Objects.requireNonNull(is), StandardCharsets.UTF_8);
+            LOGGER.trace("Instance of {} was created", Reader.class.getName());
+
+            properties.load(reader);
+            LOGGER.debug("Properties were loaded from {}", PROPERTY_FILE);
+        } catch (IOException e) {
+            LOGGER.error("Error getting data from file");
+        }
+    }
+
+    /**
+     * This method downloads properties from an external file (PROPERTY_FOLDER + PROPERTY_FILE)
+     *
+     * @param properties (Properties) downloaded properties
+     * @param file       (File) external file
+     */
+    private static void downloadExternalProperties(Properties properties, File file) {
+        try (InputStream is = new FileInputStream(file)) {
+            LOGGER.trace("Instance of {} was created", InputStream.class.getName());
+
+            Reader reader = new InputStreamReader(is, StandardCharsets.UTF_8);
+            LOGGER.trace("Instance of {} was created", Reader.class.getName());
+
+            properties.load(reader);
+            LOGGER.debug("Properties were loaded from {}", PROPERTY_FOLDER + "/" + PROPERTY_FILE);
+        } catch (IOException e) {
+            LOGGER.error("Error getting data from file");
+        }
     }
 
     /**
