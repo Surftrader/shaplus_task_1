@@ -49,22 +49,15 @@
                                         <descriptorRef>jar-with-dependencies</descriptorRef>
                                     </descriptorRefs>
                                     <!-- MainClass in mainfest make a executable jar -->
-                                    <appendAssemblyId>false</appendAssemblyId>
+                                    <appendAssemblyId>true</appendAssemblyId>
                                     <finalName>${project.artifactId}-assembly-${project.version}</finalName>
                                     <archive>
                                         <manifest>
                                             <mainClass>ua.com.poseal.maven.project.App</mainClass>
+                                            <addClasspath>true</addClasspath>
+                                            <Class-Path>./config/</Class-Path>
                                         </manifest>
                                     </archive>
-                                    <fileSets>
-                                        <fileSet>
-                                            <directory>${project.basedir}</directory>
-                                            <outputDirectory>config</outputDirectory>
-                                            <includes>
-                                                <include>${project.property.file}</include>
-                                            </includes>
-                                        </fileSet>
-                                    </fileSets>
                                 </configuration>
                             </execution>
                         </executions>
@@ -97,7 +90,10 @@
                                     <transformers>
                                         <transformer
                                                 implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                                            <mainClass>ua.com.poseal.maven.project.App</mainClass>
+                                            <manifestEntries>
+                                                <mainClass>ua.com.poseal.maven.project.App</mainClass>
+                                                <Class-Path>./config/</Class-Path>
+                                            </manifestEntries>
                                         </transformer>
                                         <transformer
                                                 implementation="org.apache.maven.plugins.shade.resource.IncludeResourceTransformer">

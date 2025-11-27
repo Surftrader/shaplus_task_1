@@ -15,15 +15,13 @@ public class JsonView implements View {
 
     @Override
     public void print(Message message) {
-        LOGGER.trace("Entered print() method with argument message = {}", message);
+        LOGGER.debug("Entered print() method with argument message = {}", message);
         try {
             String valueAsString = mapper.writeValueAsString(message);
             LOGGER.info("Get valueAsString: {}", valueAsString);
-
-            System.out.println(valueAsString);
         } catch (JsonProcessingException e) {
-            LOGGER.error("Error writing json");
+            LOGGER.error("Error writing json", e);
         }
-        LOGGER.trace("Exited print() method, class: {}", JsonView.class.getName());
+        LOGGER.debug("Exited print() method, class: {}", JsonView.class.getName());
     }
 }

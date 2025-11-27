@@ -38,3 +38,240 @@
 864  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
 881  [main] INFO  ua.com.poseal.maven.project.App - Get type: "null" from system properties
 1393 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+979  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+997  [main] INFO  ua.com.poseal.maven.project.App - Get format: "xml" from system properties
+1515 [main] INFO  u.com.poseal.maven.project.XMLView - Get valueAsString: <Message><message>Привіт, Сергій!</message></Message>
+589  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+603  [main] INFO  ua.com.poseal.maven.project.App - Get format: "json" from system properties
+969  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+673  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+697  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1173 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+1354 [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+1383 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+2511 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ??????!"}
+861  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+879  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1972 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+1882 [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+1910 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+3151 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+459  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Hi Sergiy" from application.properties
+472  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+768  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, Hi Sergiy!"}
+509  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Hi Sergiy" from application.properties
+523  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+853  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, Hi Sergiy!"}
+1173 [main] INFO  ua.com.poseal.maven.project.App - Get username: "BBB" from application.properties
+1200 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1691 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, BBB!"}
+456  [main] INFO  ua.com.poseal.maven.project.App - Get username: "BBB" from application.properties
+469  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+769  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, BBB!"}
+518  [main] INFO  ua.com.poseal.maven.project.App - Get username: "BBB" from application.properties
+532  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+841  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, BBB!"}
+477  [main] INFO  ua.com.poseal.maven.project.App - Get username: "BBB" from application.properties
+487  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+813  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, BBB!"}
+474  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SSS" from application.properties
+484  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+794  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SSS!"}
+466  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SSS" from application.properties
+477  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+767  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SSS!"}
+453  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SW" from application.properties
+463  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+772  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SW!"}
+480  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SW" from application.properties
+495  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+808  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SW!"}
+450  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SS" from application.properties
+460  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+785  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SS!"}
+472  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SS" from application.properties
+483  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+781  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SS!"}
+472  [main] INFO  ua.com.poseal.maven.project.App - Get username: "SW" from application.properties
+486  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+802  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, SW!"}
+492  [main] INFO  ua.com.poseal.maven.project.App - Get username: "???" from application.properties
+511  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+855  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ???!"}
+489  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Hi" from application.properties
+504  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+859  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, Hi!"}
+546  [main] INFO  ua.com.poseal.maven.project.App - Get username: "???" from application.properties
+563  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+910  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ???!"}
+563  [main] INFO  ua.com.poseal.maven.project.App - Get username: "FFF" from application.properties
+575  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+895  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, FFF!"}
+897  [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+911  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1267 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ??????!"}
+784  [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+797  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1790 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ??????!"}
+431  [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+443  [main] INFO  ua.com.poseal.maven.project.App - Get format: "xml" from system properties
+994  [main] INFO  u.com.poseal.maven.project.XMLView - Get valueAsString: <Message><message>??????, ??????!</message></Message>
+425  [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+435  [main] INFO  ua.com.poseal.maven.project.App - Get format: "xm" from system properties
+719  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ??????!"}
+1201 [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+1224 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+2256 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+572  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+588  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1273 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+1605 [main] INFO  ua.com.poseal.maven.project.App - Get username: "Саша" from application.properties
+1627 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+2774 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Саша!"}
+468  [main] INFO  ua.com.poseal.maven.project.App - Get username: "????" from application.properties
+482  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+775  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ????!"}
+443  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Саша" from application.properties
+455  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+774  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Саша!"}
+446  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Саша" from application.properties
+456  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+834  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Саша!"}
+494  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Саша" from application.properties
+511  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+832  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Саша!"}
+443  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Саша" from application.properties
+454  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+830  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Саша!"}
+445  [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+459  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+755  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ??????!"}
+798  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+818  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1236 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+463  [main] INFO  ua.com.poseal.maven.project.App - Get username: "??????" from application.properties
+473  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+776  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, ??????!"}
+1177 [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+1196 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+2108 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+498  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+512  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+904  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+455  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Alex" from application.properties
+469  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+759  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, Alex!"}
+440  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Alex" from application.properties
+451  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+746  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"??????, Alex!"}
+508  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Ale" from application.properties
+527  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+825  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Ale!"}
+425  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Alew" from application.properties
+435  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+726  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Alew!"}
+517  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+532  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+854  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+550  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+561  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+931  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+531  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Alexwww" from application.properties
+542  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+932  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Alexwww!"}
+794  [main] TRACE ua.com.poseal.maven.project.App - Entered downloadProperties() method
+808  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.util.Properties was created
+812  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.InputStream was created
+812  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.Reader was created
+813  [main] DEBUG ua.com.poseal.maven.project.App - Properties were loaded from application.properties
+814  [main] TRACE ua.com.poseal.maven.project.App - Exited downloadProperties() method
+814  [main] TRACE ua.com.poseal.maven.project.App - Entered createMessage() method
+814  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+815  [main] TRACE ua.com.poseal.maven.project.App - Exited createMessage() method
+816  [main] TRACE ua.com.poseal.maven.project.App - Entered initView() method
+816  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1073 [main] DEBUG ua.com.poseal.maven.project.App - View was initialized as ua.com.poseal.maven.project.JsonView
+1073 [main] TRACE ua.com.poseal.maven.project.App - Exited initView() method
+1073 [main] TRACE u.com.poseal.maven.project.JsonView - Entered print() method with argument message = Привіт, Сергій!
+1142 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+1142 [main] TRACE u.com.poseal.maven.project.JsonView - Exited print() method, class: ua.com.poseal.maven.project.JsonView
+443  [main] TRACE ua.com.poseal.maven.project.App - Entered downloadProperties() method
+452  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.util.Properties was created
+456  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.InputStream was created
+457  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.Reader was created
+458  [main] DEBUG ua.com.poseal.maven.project.App - Properties were loaded from application.properties
+458  [main] TRACE ua.com.poseal.maven.project.App - Exited downloadProperties() method
+459  [main] TRACE ua.com.poseal.maven.project.App - Entered createMessage() method
+459  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+460  [main] TRACE ua.com.poseal.maven.project.App - Exited createMessage() method
+461  [main] TRACE ua.com.poseal.maven.project.App - Entered initView() method
+461  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+725  [main] DEBUG ua.com.poseal.maven.project.App - View was initialized as ua.com.poseal.maven.project.JsonView
+725  [main] TRACE ua.com.poseal.maven.project.App - Exited initView() method
+725  [main] TRACE u.com.poseal.maven.project.JsonView - Entered print() method with argument message = Привіт, Сергій!
+787  [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+789  [main] TRACE u.com.poseal.maven.project.JsonView - Exited print() method, class: ua.com.poseal.maven.project.JsonView
+823  [main] TRACE ua.com.poseal.maven.project.App - Entered downloadProperties() method
+837  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.util.Properties was created
+842  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.InputStream was created
+843  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.Reader was created
+844  [main] DEBUG ua.com.poseal.maven.project.App - Properties were loaded from application.properties
+844  [main] TRACE ua.com.poseal.maven.project.App - Exited downloadProperties() method
+845  [main] TRACE ua.com.poseal.maven.project.App - Entered createMessage() method
+846  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+847  [main] TRACE ua.com.poseal.maven.project.App - Exited createMessage() method
+849  [main] TRACE ua.com.poseal.maven.project.App - Entered initView() method
+849  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1785 [main] DEBUG ua.com.poseal.maven.project.App - View was initialized as ua.com.poseal.maven.project.JsonView
+1785 [main] TRACE ua.com.poseal.maven.project.App - Exited initView() method
+1785 [main] TRACE u.com.poseal.maven.project.JsonView - Entered print() method with argument message = Привіт, Сергій!
+1893 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+1893 [main] TRACE u.com.poseal.maven.project.JsonView - Exited print() method, class: ua.com.poseal.maven.project.JsonView
+601  [main] TRACE ua.com.poseal.maven.project.App - Entered downloadProperties() method
+613  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.util.Properties was created
+615  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.InputStream was created
+616  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.Reader was created
+618  [main] DEBUG ua.com.poseal.maven.project.App - Properties were loaded from config/application.properties
+619  [main] TRACE ua.com.poseal.maven.project.App - Exited downloadProperties() method
+619  [main] TRACE ua.com.poseal.maven.project.App - Entered createMessage() method
+619  [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+620  [main] TRACE ua.com.poseal.maven.project.App - Exited createMessage() method
+621  [main] TRACE ua.com.poseal.maven.project.App - Entered initView() method
+622  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1239 [main] DEBUG ua.com.poseal.maven.project.App - View was initialized as ua.com.poseal.maven.project.JsonView
+1240 [main] TRACE ua.com.poseal.maven.project.App - Exited initView() method
+1240 [main] TRACE u.com.poseal.maven.project.JsonView - Entered print() method with argument message = Привіт, Сергій!
+1331 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+1332 [main] TRACE u.com.poseal.maven.project.JsonView - Exited print() method, class: ua.com.poseal.maven.project.JsonView
+1184 [main] TRACE ua.com.poseal.maven.project.App - Entered downloadProperties() method
+1197 [main] TRACE ua.com.poseal.maven.project.App - Instance of java.util.Properties was created
+1203 [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.InputStream was created
+1203 [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.Reader was created
+1206 [main] DEBUG ua.com.poseal.maven.project.App - Properties were loaded from config/application.properties
+1206 [main] TRACE ua.com.poseal.maven.project.App - Exited downloadProperties() method
+1206 [main] TRACE ua.com.poseal.maven.project.App - Entered createMessage() method
+1208 [main] INFO  ua.com.poseal.maven.project.App - Get username: "Сергій" from application.properties
+1210 [main] TRACE ua.com.poseal.maven.project.App - Exited createMessage() method
+1212 [main] TRACE ua.com.poseal.maven.project.App - Entered initView() method
+1213 [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+2013 [main] DEBUG ua.com.poseal.maven.project.App - View was initialized as ua.com.poseal.maven.project.JsonView
+2013 [main] TRACE ua.com.poseal.maven.project.App - Exited initView() method
+2014 [main] TRACE u.com.poseal.maven.project.JsonView - Entered print() method with argument message = Привіт, Сергій!
+2145 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, Сергій!"}
+2146 [main] TRACE u.com.poseal.maven.project.JsonView - Exited print() method, class: ua.com.poseal.maven.project.JsonView
+916  [main] TRACE ua.com.poseal.maven.project.App - Entered downloadProperties() method
+931  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.util.Properties was created
+938  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.InputStream was created
+939  [main] TRACE ua.com.poseal.maven.project.App - Instance of java.io.Reader was created
+939  [main] DEBUG ua.com.poseal.maven.project.App - Properties were loaded from config/application.properties
+940  [main] TRACE ua.com.poseal.maven.project.App - Exited downloadProperties() method
+940  [main] TRACE ua.com.poseal.maven.project.App - Entered createMessage() method
+941  [main] INFO  ua.com.poseal.maven.project.App - Get username: "null" from application.properties
+941  [main] TRACE ua.com.poseal.maven.project.App - Exited createMessage() method
+943  [main] TRACE ua.com.poseal.maven.project.App - Entered initView() method
+944  [main] INFO  ua.com.poseal.maven.project.App - Get format: "null" from system properties
+1425 [main] DEBUG ua.com.poseal.maven.project.App - View was initialized as ua.com.poseal.maven.project.JsonView
+1425 [main] TRACE ua.com.poseal.maven.project.App - Exited initView() method
+1426 [main] TRACE u.com.poseal.maven.project.JsonView - Entered print() method with argument message = Привіт, null!
+1580 [main] INFO  u.com.poseal.maven.project.JsonView - Get valueAsString: {"message":"Привіт, null!"}
+1581 [main] TRACE u.com.poseal.maven.project.JsonView - Exited print() method, class: ua.com.poseal.maven.project.JsonView

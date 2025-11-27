@@ -32,12 +32,12 @@ public class App {
      * @return (Message) created message
      */
     private static Message createMessage(Properties properties) {
-        LOGGER.trace("Entered createMessage() method");
+        LOGGER.debug("Entered createMessage() method");
 
         String username = properties.getProperty(USER_NAME);
         LOGGER.info("Get username: \"{}\" from {}", username, PROPERTY_FILE);
 
-        LOGGER.trace("Exited createMessage() method");
+        LOGGER.debug("Exited createMessage() method");
         return new Message(START_TEXT_MESSAGE + username + END_TEXT_MESSAGE);
 
     }
@@ -48,10 +48,10 @@ public class App {
      * @return (Properties) downloaded properties
      */
     private static Properties downloadProperties() {
-        LOGGER.trace("Entered downloadProperties() method");
+        LOGGER.debug("Entered downloadProperties() method");
 
         Properties properties = new Properties();
-        LOGGER.trace("Instance of {} was created", Properties.class.getName());
+        LOGGER.debug("Instance of {} was created", Properties.class.getName());
         File file = new File(PROPERTY_FOLDER + "/" + PROPERTY_FILE);
         if (file.exists()) {
             downloadExternalProperties(properties, file);
@@ -59,7 +59,7 @@ public class App {
             downloadInternalProperties(properties);
         }
 
-        LOGGER.trace("Exited downloadProperties() method");
+        LOGGER.debug("Exited downloadProperties() method");
         return properties;
     }
 
@@ -70,10 +70,10 @@ public class App {
      */
     private static void downloadInternalProperties(Properties properties) {
         try (InputStream is = App.class.getClassLoader().getResourceAsStream(PROPERTY_FILE)) {
-            LOGGER.trace("Instance of {} was created", InputStream.class.getName());
+            LOGGER.debug("Instance of {} was created", InputStream.class.getName());
 
             Reader reader = new InputStreamReader(Objects.requireNonNull(is), StandardCharsets.UTF_8);
-            LOGGER.trace("Instance of {} was created", Reader.class.getName());
+            LOGGER.debug("Instance of {} was created", Reader.class.getName());
 
             properties.load(reader);
             LOGGER.debug("Properties were loaded from {}", PROPERTY_FILE);
@@ -90,10 +90,10 @@ public class App {
      */
     private static void downloadExternalProperties(Properties properties, File file) {
         try (InputStream is = new FileInputStream(file)) {
-            LOGGER.trace("Instance of {} was created", InputStream.class.getName());
+            LOGGER.debug("Instance of {} was created", InputStream.class.getName());
 
             Reader reader = new InputStreamReader(is, StandardCharsets.UTF_8);
-            LOGGER.trace("Instance of {} was created", Reader.class.getName());
+            LOGGER.debug("Instance of {} was created", Reader.class.getName());
 
             properties.load(reader);
             LOGGER.debug("Properties were loaded from {}", PROPERTY_FOLDER + "/" + PROPERTY_FILE);
@@ -109,7 +109,7 @@ public class App {
      * @return (View) instance of View
      */
     private static View createView() {
-        LOGGER.trace("Entered initView() method");
+        LOGGER.debug("Entered initView() method");
 
         String format = System.getProperty(OUTPUT_FORMAT_KEY);
         LOGGER.info("Get format: \"{}\" from system properties", format);
@@ -123,7 +123,7 @@ public class App {
             LOGGER.debug("View was initialized as {}", JsonView.class.getName());
         }
 
-        LOGGER.trace("Exited initView() method");
+        LOGGER.debug("Exited initView() method");
         return view;
     }
 }
